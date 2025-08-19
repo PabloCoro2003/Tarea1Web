@@ -1,0 +1,40 @@
+*{ padding: 0px; margin: 0px; border: 0px;}
+.caja1 {
+    background-color:pink;
+    padding: 10px;
+    margin: 10px;
+}
+.caja2 {
+    background-color: yellow;
+    padding: 10px;
+    margin: 10px;
+}
+.caja3 {
+    background-color: green;
+    padding: 10px;
+    margin: 10px;
+}
+.caja11{
+    background-color: antiquewhite;
+}
+.hijo{
+    background-color: green;
+    padding: 25px;
+}
+.nieto{
+    background-color: red;
+    padding: 15px;
+}
+.bisnieto{
+    background-color: cyan;
+    padding: 30px;
+}
+.padre{
+    background-color: darkmagenta;
+    padding: 35px;
+}
+.abuelo{
+    background-color: blue;
+    padding: 40px;
+
+}
